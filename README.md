@@ -1,5 +1,7 @@
 # Consequence
 
+[![DOI](https://zenodo.org/badge/github/1367378094.svg)](https://doi.org/10.5281/zenodo.24688764)
+
 Architectural specifications, invariants, models, patterns, anti-patterns, and arguments for governing consequential systems.
 
 ## Invariants
