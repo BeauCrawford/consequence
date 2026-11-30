@@ -11,6 +11,11 @@ authors:
     given-names: Beau
     orcid: "https://orcid.org/0009-0009-2263-3929"
 
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24688764"
+    description: "Persistent concept DOI for Consequence"
+
 abstract: >-
   An evolving independent research corpus of architectural
   specifications, invariants, models, patterns, anti-patterns,
