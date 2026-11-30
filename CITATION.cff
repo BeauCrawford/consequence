@@ -1,0 +1,35 @@
+
+cff-version: 1.2.0
+message: "If you reference this research, please cite it using the provided metadata."
+
+title: "Consequence: Architectural Foundations for Governing Consequential Systems"
+
+type: dataset
+
+authors:
+  - family-names: Crawford
+    given-names: Beau
+    orcid: "https://orcid.org/0009-0009-2263-3929"
+
+abstract: >-
+  An evolving independent research corpus of architectural
+  specifications, invariants, models, patterns, anti-patterns,
+  and arguments for governing consequential systems.
+
+  The research investigates constitutive authority, constraint
+  geometry, semantic continuity, governed agency, and the
+  structural conditions under which consequential computation
+  may be admitted.
+
+repository-code: "https://github.com/BeauCrawford/consequence"
+
+keywords:
+  - Consequential Systems
+  - Admissibility Computing
+  - Constraint Geometry
+  - Constitutive Authority
+  - Constraint-Governed Agency
+  - Semantic Continuity
+  - Formal Verification
+  - Agentic AI
+  - AI Governance
